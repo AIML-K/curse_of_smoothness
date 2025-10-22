@@ -10,7 +10,7 @@ Empirically, we demonstrate that FNN optimization becomes significantly more dif
 In particular, we verify that gradients in FNNs vanish in deeper layers as the hidden state functions become smoother.
 These findings suggest that applying standard deep learning techniques to functional data without accounting for the unique properties of functional data can lead to misleading or suboptimal results.
 
-Paper link will be updated.
+[Paper](https://github.com/cth127/cth127.github.io/blob/main/assets/pdf/2025/IEEE2025_Paper.pdf)
 
 ### To reproduce the results
 
