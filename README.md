@@ -14,7 +14,10 @@ These findings suggest that applying standard deep learning techniques to functi
 
 ### To reproduce the results
 
-1. Install requirements according to `requirements.txt`.
-2. Download BCI dataset and place it on `/data/` folder.
-3. Run `run.sh` to obtain Table 1.
-4. Run notebooks in `/notebook/` folder to obtain the Figure 1.
+1. Download BCI Competition Dataset from [here](https://www.bbci.de/competition/iv/#dataset2a)
+2. Install requirements according to `requirements.txt`.
+3. Download BCI dataset and place it on `/data/` folder.
+4. Run `run.sh` to obtain Table 1.
+5. Run notebooks in `/notebook/` folder to obtain the Figure 1.
+
+
